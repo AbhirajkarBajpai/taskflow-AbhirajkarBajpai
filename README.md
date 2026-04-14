@@ -117,6 +117,8 @@ docker exec -it taskflow-api npm run migrate:up
 
 ## 5. Seeding Database
 
+If Seeding DB do not run automatically:
+
 ```bash
 docker exec -it taskflow-api npm run seed
 ```
