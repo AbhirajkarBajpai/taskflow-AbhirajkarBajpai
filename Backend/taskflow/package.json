@@ -1,0 +1,23 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "TaskFlow backend assignment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate:up": "node-pg-migrate up -m migrations",
+    "seed": "node seeds/seed.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "node-pg-migrate": "^7.9.1",
+    "pg": "^8.16.3",
+    "pino": "^9.9.0",
+    "pino-http": "^10.4.0",
+    "zod": "^3.25.76"
+  }
+}
